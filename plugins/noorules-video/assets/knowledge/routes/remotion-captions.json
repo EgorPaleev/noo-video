@@ -1,0 +1,18 @@
+{
+  "type": "remotion-captions",
+  "title": "Субтитры в Remotion",
+  "inputs": [
+    "transcript"
+  ],
+  "output": "caption-assets",
+  "materials": [
+    {
+      "id": "media/skills/remotion-captions/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/remotion-best-practices/remotion-captions/REFERENCE.md",
+      "kind": "skills",
+      "title": "Generating captions",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

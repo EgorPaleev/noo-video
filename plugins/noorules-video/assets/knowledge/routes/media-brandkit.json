@@ -1,0 +1,18 @@
+{
+  "type": "media-brandkit",
+  "title": "Бренд-система и брендбук",
+  "inputs": [
+    "brand-brief"
+  ],
+  "output": "brandkit-plan",
+  "materials": [
+    {
+      "id": "media/skills/higgsfield-brandkit/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/higgsfield-brandkit/SKILL.md",
+      "kind": "skills",
+      "title": "Higgsfield Brandkit",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

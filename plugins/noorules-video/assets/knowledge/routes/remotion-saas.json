@@ -1,0 +1,19 @@
+{
+  "type": "remotion-saas",
+  "title": "Встраивание Remotion в SaaS",
+  "inputs": [
+    "project-evidence",
+    "video-plan"
+  ],
+  "output": "integration-plan",
+  "materials": [
+    {
+      "id": "media/skills/remotion-saas/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/remotion-best-practices/remotion-saas/REFERENCE.md",
+      "kind": "skills",
+      "title": "Choosing a template or a framework",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

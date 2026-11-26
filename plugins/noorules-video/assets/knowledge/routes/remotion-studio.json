@@ -1,0 +1,18 @@
+{
+  "type": "remotion-studio",
+  "title": "Проверка в Remotion Studio",
+  "inputs": [
+    "animation-change"
+  ],
+  "output": "preview-report",
+  "materials": [
+    {
+      "id": "media/skills/remotion-studio/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/remotion-best-practices/remotion-studio/REFERENCE.md",
+      "kind": "skills",
+      "title": "Useful flags",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "media-marketplace-cards",
+  "title": "Карточки маркетплейса",
+  "inputs": [
+    "product-brief"
+  ],
+  "output": "card-plan",
+  "materials": [
+    {
+      "id": "media/skills/higgsfield-marketplace-cards/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/higgsfield-marketplace-cards/SKILL.md",
+      "kind": "skills",
+      "title": "Marketplace Cards",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

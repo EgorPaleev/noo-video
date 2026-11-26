@@ -1,0 +1,19 @@
+{
+  "type": "media-website",
+  "title": "Медиа и взаимодействия для веб-страницы",
+  "inputs": [
+    "functional-case",
+    "media-brief"
+  ],
+  "output": "website-media-plan",
+  "materials": [
+    {
+      "id": "media/skills/higgsfield-websites/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/higgsfield-websites/SKILL.md",
+      "kind": "skills",
+      "title": "Higgsfield website builder (CLI) — three product types, three flows",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

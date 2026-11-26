@@ -1,0 +1,9 @@
+{
+  "mobile/rules/projects/nootinder-mobile/docs/AGENTS.md": {
+    "path": "mobile/rules/projects/nootinder-mobile/docs/AGENTS.md",
+    "kind": "rules",
+    "title": "AGENT.md",
+    "scope": "nootinder-mobile",
+    "lifecycle": "project-snapshot"
+  }
+}

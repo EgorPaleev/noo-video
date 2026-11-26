@@ -1,0 +1,18 @@
+{
+  "type": "remotion-reference",
+  "title": "Справка по Remotion",
+  "inputs": [
+    "technical-question"
+  ],
+  "output": "reference-notes",
+  "materials": [
+    {
+      "id": "media/skills/remotion-docs/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/remotion-docs/SKILL.md",
+      "kind": "skills",
+      "title": "Searching the docs",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "media-explainer",
+  "title": "Объясняющее видео",
+  "inputs": [
+    "product-brief"
+  ],
+  "output": "video-plan",
+  "materials": [
+    {
+      "id": "media/skills/higgsfield-video-explainer/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/higgsfield-video-explainer/SKILL.md",
+      "kind": "skills",
+      "title": "Video explainer",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

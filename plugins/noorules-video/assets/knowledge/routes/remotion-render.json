@@ -1,0 +1,18 @@
+{
+  "type": "remotion-render",
+  "title": "Рендер Remotion",
+  "inputs": [
+    "animation-change"
+  ],
+  "output": "rendered-video",
+  "materials": [
+    {
+      "id": "media/skills/remotion-render/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/remotion-best-practices/remotion-render/REFERENCE.md",
+      "kind": "skills",
+      "title": "General rendering strategy",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

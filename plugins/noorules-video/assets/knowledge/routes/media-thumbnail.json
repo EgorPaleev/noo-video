@@ -1,0 +1,18 @@
+{
+  "type": "media-thumbnail",
+  "title": "Обложка YouTube",
+  "inputs": [
+    "media-brief"
+  ],
+  "output": "thumbnail-plan",
+  "materials": [
+    {
+      "id": "media/skills/higgsfield-youtube-thumbnail/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/higgsfield-youtube-thumbnail/SKILL.md",
+      "kind": "skills",
+      "title": "Higgsfield YouTube Thumbnail",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

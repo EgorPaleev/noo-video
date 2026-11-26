@@ -1,0 +1,19 @@
+{
+  "type": "remotion-media",
+  "title": "Медиа в Remotion",
+  "inputs": [
+    "video-plan",
+    "media-assets"
+  ],
+  "output": "animation-change",
+  "materials": [
+    {
+      "id": "media/skills/remotion-multimedia/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/remotion-best-practices/remotion-multimedia/REFERENCE.md",
+      "kind": "skills",
+      "title": "Getting audio duration",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

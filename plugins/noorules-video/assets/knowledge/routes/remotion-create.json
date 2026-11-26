@@ -1,0 +1,18 @@
+{
+  "type": "remotion-create",
+  "title": "Инициализация Remotion",
+  "inputs": [
+    "video-plan"
+  ],
+  "output": "render-project",
+  "materials": [
+    {
+      "id": "media/skills/remotion-create/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/remotion-create/SKILL.md",
+      "kind": "skills",
+      "title": "Scaffold a project",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

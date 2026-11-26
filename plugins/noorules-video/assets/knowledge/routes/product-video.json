@@ -1,0 +1,39 @@
+{
+  "type": "product-video",
+  "title": "Продуктовое видео",
+  "inputs": [
+    "product-brief"
+  ],
+  "output": "video-plan",
+  "materials": [
+    {
+      "id": "media/workflows/product-film.md",
+      "load": "default",
+      "path": "media/workflows/product-film.md",
+      "kind": "workflows",
+      "title": "Продуктовое видео"
+    },
+    {
+      "id": "media/skills/remotion-best-practices/SKILL.md",
+      "anyPreset": [
+        "remotion"
+      ],
+      "load": "on-demand",
+      "path": "media/skills/remotion-best-practices/SKILL.md",
+      "kind": "skills",
+      "title": "Preserve user changes",
+      "lifecycle": "tool-snapshot"
+    },
+    {
+      "id": "media/skills/remotion-render/SKILL.md",
+      "anyPreset": [
+        "remotion"
+      ],
+      "load": "on-demand",
+      "path": "media/skills/remotion-best-practices/remotion-render/REFERENCE.md",
+      "kind": "skills",
+      "title": "General rendering strategy",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

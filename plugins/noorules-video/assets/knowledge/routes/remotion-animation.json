@@ -1,0 +1,18 @@
+{
+  "type": "remotion-animation",
+  "title": "Анимация в Remotion",
+  "inputs": [
+    "video-plan"
+  ],
+  "output": "animation-change",
+  "materials": [
+    {
+      "id": "media/skills/remotion-markup/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/remotion-markup/SKILL.md",
+      "kind": "skills",
+      "title": "Preserve user changes",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

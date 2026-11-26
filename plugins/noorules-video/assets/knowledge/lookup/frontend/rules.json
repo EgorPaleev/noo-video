@@ -1,0 +1,7 @@
+{
+  "frontend/rules/core/documentation.md": {
+    "path": "frontend/rules/core/documentation.md",
+    "kind": "rules",
+    "title": "Documentation Maintenance"
+  }
+}

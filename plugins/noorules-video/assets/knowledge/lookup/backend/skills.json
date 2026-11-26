@@ -1,0 +1,9 @@
+{
+  "backend/skills/sovpa-backend-change/references/project-context.md": {
+    "path": "backend/skills/sovpa-backend-change/references/project-context.md",
+    "kind": "references",
+    "title": "Контекст реального проекта",
+    "scope": "nootinder-api",
+    "lifecycle": "project-snapshot"
+  }
+}

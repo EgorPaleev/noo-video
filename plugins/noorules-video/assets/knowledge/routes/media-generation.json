@@ -1,0 +1,25 @@
+{
+  "type": "media-generation",
+  "title": "Генерация медиа",
+  "inputs": [
+    "media-brief"
+  ],
+  "output": "media-plan",
+  "materials": [
+    {
+      "id": "media/workflows/product-film.md",
+      "load": "default",
+      "path": "media/workflows/product-film.md",
+      "kind": "workflows",
+      "title": "Продуктовое видео"
+    },
+    {
+      "id": "media/skills/higgsfield-generate/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/higgsfield-generate/SKILL.md",
+      "kind": "skills",
+      "title": "Higgsfield Generate",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

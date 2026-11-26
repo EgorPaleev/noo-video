@@ -1,0 +1,18 @@
+{
+  "type": "media-photoshoot",
+  "title": "Предметная съёмка",
+  "inputs": [
+    "product-brief"
+  ],
+  "output": "photoshoot-plan",
+  "materials": [
+    {
+      "id": "media/skills/higgsfield-product-photoshoot/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/higgsfield-product-photoshoot/SKILL.md",
+      "kind": "skills",
+      "title": "Product Photoshoot",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

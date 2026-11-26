@@ -1,0 +1,18 @@
+{
+  "type": "remotion-interaction",
+  "title": "Интерактивность Remotion",
+  "inputs": [
+    "video-plan"
+  ],
+  "output": "animation-change",
+  "materials": [
+    {
+      "id": "media/skills/remotion-interactivity/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/remotion-best-practices/remotion-interactivity/REFERENCE.md",
+      "kind": "skills",
+      "title": "Make an HTML element interactive using `Interactive`",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

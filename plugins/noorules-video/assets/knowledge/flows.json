@@ -1,0 +1,27 @@
+{
+  "version": "0.4.6",
+  "tasks": {
+    "discovery": {
+      "skill": "noo-video-clarify",
+      "inputs": [
+        "request"
+      ],
+      "output": "project-brief"
+    },
+    "analysis": {
+      "skill": "noo-video-clarify",
+      "inputs": [
+        "project-brief"
+      ],
+      "output": "functional-case"
+    },
+    "model-selection": {
+      "skill": "noo-video-model",
+      "inputs": [
+        "task-brief"
+      ],
+      "output": "model-plan"
+    }
+  },
+  "pipelines": {}
+}

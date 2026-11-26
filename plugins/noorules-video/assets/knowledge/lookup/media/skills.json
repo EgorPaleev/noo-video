@@ -1,0 +1,2432 @@
+{
+  "media/skills/higgsfield-brandkit/SKILL.md": {
+    "path": "media/skills/higgsfield-brandkit/SKILL.md",
+    "kind": "skills",
+    "title": "Higgsfield Brandkit",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/agents/openai.yaml": {
+    "path": "media/skills/higgsfield-brandkit/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/asset-analysis.md": {
+    "path": "media/skills/higgsfield-brandkit/references/asset-analysis.md",
+    "kind": "references",
+    "title": "Precise asset analysis",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/brand-lock.md": {
+    "path": "media/skills/higgsfield-brandkit/references/brand-lock.md",
+    "kind": "references",
+    "title": "Brand Lock",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/brandbook.md": {
+    "path": "media/skills/higgsfield-brandkit/references/brandbook.md",
+    "kind": "references",
+    "title": "Brandbook",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/brandkit-design-brain.md": {
+    "path": "media/skills/higgsfield-brandkit/references/brandkit-design-brain.md",
+    "kind": "references",
+    "title": "Brandkit Design Brain",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/concept-boards.md": {
+    "path": "media/skills/higgsfield-brandkit/references/concept-boards.md",
+    "kind": "references",
+    "title": "Essential Kit selection",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/handoff.md": {
+    "path": "media/skills/higgsfield-brandkit/references/handoff.md",
+    "kind": "references",
+    "title": "Local Brandkit state routing",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/inline-widgets.md": {
+    "path": "media/skills/higgsfield-brandkit/references/inline-widgets.md",
+    "kind": "references",
+    "title": "Local visual reviews",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/intake.md": {
+    "path": "media/skills/higgsfield-brandkit/references/intake.md",
+    "kind": "references",
+    "title": "Brandkit intake",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/logo-export-payloads.md": {
+    "path": "media/skills/higgsfield-brandkit/references/logo-export-payloads.md",
+    "kind": "references",
+    "title": "Exact Brandkit logo-export payloads",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/logo-prompt-enhancer.md": {
+    "path": "media/skills/higgsfield-brandkit/references/logo-prompt-enhancer.md",
+    "kind": "references",
+    "title": "Brandkit Recraft logo prompt enhancer",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/logo.md": {
+    "path": "media/skills/higgsfield-brandkit/references/logo.md",
+    "kind": "references",
+    "title": "Logo system",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/merchandise.md": {
+    "path": "media/skills/higgsfield-brandkit/references/merchandise.md",
+    "kind": "references",
+    "title": "Merchandise",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/mockups.md": {
+    "path": "media/skills/higgsfield-brandkit/references/mockups.md",
+    "kind": "references",
+    "title": "Mockups",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/packaging.md": {
+    "path": "media/skills/higgsfield-brandkit/references/packaging.md",
+    "kind": "references",
+    "title": "Packaging",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/palette.md": {
+    "path": "media/skills/higgsfield-brandkit/references/palette.md",
+    "kind": "references",
+    "title": "Color palette",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/posters-banners.md": {
+    "path": "media/skills/higgsfield-brandkit/references/posters-banners.md",
+    "kind": "references",
+    "title": "Posters and banners",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/prerequisites.md": {
+    "path": "media/skills/higgsfield-brandkit/references/prerequisites.md",
+    "kind": "references",
+    "title": "Local prerequisites",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/presentation-deck.md": {
+    "path": "media/skills/higgsfield-brandkit/references/presentation-deck.md",
+    "kind": "references",
+    "title": "Presentation deck",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/preview-payloads.md": {
+    "path": "media/skills/higgsfield-brandkit/references/preview-payloads.md",
+    "kind": "references",
+    "title": "Exact Brandkit preview payloads",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/qa-and-iteration.md": {
+    "path": "media/skills/higgsfield-brandkit/references/qa-and-iteration.md",
+    "kind": "references",
+    "title": "QA and iteration",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/signage.md": {
+    "path": "media/skills/higgsfield-brandkit/references/signage.md",
+    "kind": "references",
+    "title": "Signage",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/social-templates.md": {
+    "path": "media/skills/higgsfield-brandkit/references/social-templates.md",
+    "kind": "references",
+    "title": "Social media graphics",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/state-payloads.md": {
+    "path": "media/skills/higgsfield-brandkit/references/state-payloads.md",
+    "kind": "references",
+    "title": "Exact Brandkit state payloads",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/references/typography.md": {
+    "path": "media/skills/higgsfield-brandkit/references/typography.md",
+    "kind": "references",
+    "title": "Typography",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/scripts/brandkit.py": {
+    "path": "media/skills/higgsfield-brandkit/scripts/brandkit.py.txt",
+    "kind": "assets",
+    "title": "brandkit",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/scripts/build_brandbook.py": {
+    "path": "media/skills/higgsfield-brandkit/scripts/build_brandbook.py.txt",
+    "kind": "assets",
+    "title": "build_brandbook",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-brandkit/scripts/render_brandbook_pdf.py": {
+    "path": "media/skills/higgsfield-brandkit/scripts/render_brandbook_pdf.py.txt",
+    "kind": "assets",
+    "title": "render_brandbook_pdf",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/SKILL.md": {
+    "path": "media/skills/higgsfield-faceless-video/SKILL.md",
+    "kind": "skills",
+    "title": "Faceless video",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/references/captions.md": {
+    "path": "media/skills/higgsfield-faceless-video/references/captions.md",
+    "kind": "references",
+    "title": "Captions",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/references/channel-motion.md": {
+    "path": "media/skills/higgsfield-faceless-video/references/channel-motion.md",
+    "kind": "references",
+    "title": "Channel-style motion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/references/creative.md": {
+    "path": "media/skills/higgsfield-faceless-video/references/creative.md",
+    "kind": "references",
+    "title": "Plan a faceless production",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/references/editing.md": {
+    "path": "media/skills/higgsfield-faceless-video/references/editing.md",
+    "kind": "references",
+    "title": "Edit a previously generated video",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/references/picture-story.md": {
+    "path": "media/skills/higgsfield-faceless-video/references/picture-story.md",
+    "kind": "references",
+    "title": "Narrated picture story",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/references/presenter.md": {
+    "path": "media/skills/higgsfield-faceless-video/references/presenter.md",
+    "kind": "references",
+    "title": "Optional presenter overlay",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/references/production.md": {
+    "path": "media/skills/higgsfield-faceless-video/references/production.md",
+    "kind": "references",
+    "title": "Production workflow",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/references/prompts.md": {
+    "path": "media/skills/higgsfield-faceless-video/references/prompts.md",
+    "kind": "references",
+    "title": "Scene and narration guidance",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/references/song.md": {
+    "path": "media/skills/higgsfield-faceless-video/references/song.md",
+    "kind": "references",
+    "title": "Sung children's video",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/references/styles.md": {
+    "path": "media/skills/higgsfield-faceless-video/references/styles.md",
+    "kind": "references",
+    "title": "Visual styles",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/references/talking-characters.md": {
+    "path": "media/skills/higgsfield-faceless-video/references/talking-characters.md",
+    "kind": "references",
+    "title": "Talking characters in a children's video",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/assemble_blocks.sh": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/assemble_blocks.sh",
+    "kind": "assets",
+    "title": "assemble_blocks",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/assemble_final.sh": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/assemble_final.sh",
+    "kind": "assets",
+    "title": "assemble_final",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/assemble_partial_edit.sh": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/assemble_partial_edit.sh",
+    "kind": "assets",
+    "title": "assemble_partial_edit",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/assemble_slides.sh": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/assemble_slides.sh",
+    "kind": "assets",
+    "title": "assemble_slides",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/audio_to_captions.py": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/audio_to_captions.py.txt",
+    "kind": "assets",
+    "title": "audio_to_captions",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/bind_scene_frame_results.py": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/bind_scene_frame_results.py.txt",
+    "kind": "assets",
+    "title": "bind_scene_frame_results",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/build_scene_timeline.py": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/build_scene_timeline.py.txt",
+    "kind": "assets",
+    "title": "build_scene_timeline",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/burn_captions.sh": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/burn_captions.sh",
+    "kind": "assets",
+    "title": "burn_captions",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/check_voice.sh": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/check_voice.sh",
+    "kind": "assets",
+    "title": "check_voice",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/measure_narration_takes.py": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/measure_narration_takes.py.txt",
+    "kind": "assets",
+    "title": "measure_narration_takes",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/presenter_composite.sh": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/presenter_composite.sh",
+    "kind": "assets",
+    "title": "presenter_composite",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/speech_metrics.sh": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/speech_metrics.sh",
+    "kind": "assets",
+    "title": "speech_metrics",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/tests/test_assembly.py": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/tests/test_assembly.py.txt",
+    "kind": "assets",
+    "title": "test_assembly",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/tests/test_captions.py": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/tests/test_captions.py.txt",
+    "kind": "assets",
+    "title": "test_captions",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/tests/test_channel.py": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/tests/test_channel.py.txt",
+    "kind": "assets",
+    "title": "test_channel",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/tests/test_modes.py": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/tests/test_modes.py.txt",
+    "kind": "assets",
+    "title": "test_modes",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/tests/test_song.py": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/tests/test_song.py.txt",
+    "kind": "assets",
+    "title": "test_song",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/tests/test_timeline.py": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/tests/test_timeline.py.txt",
+    "kind": "assets",
+    "title": "test_timeline",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/trim_static_head.sh": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/trim_static_head.sh",
+    "kind": "assets",
+    "title": "trim_static_head",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/validate_motion_script.py": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/validate_motion_script.py.txt",
+    "kind": "assets",
+    "title": "validate_motion_script",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-faceless-video/scripts/validate_song_prompt.py": {
+    "path": "media/skills/higgsfield-faceless-video/scripts/validate_song_prompt.py.txt",
+    "kind": "assets",
+    "title": "validate_song_prompt",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/SKILL.md": {
+    "path": "media/skills/higgsfield-generate/SKILL.md",
+    "kind": "skills",
+    "title": "Higgsfield Generate",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/references/marketing-ad-references.md": {
+    "path": "media/skills/higgsfield-generate/references/marketing-ad-references.md",
+    "kind": "references",
+    "title": "Marketing Studio Ad References",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/references/marketing-avatars.md": {
+    "path": "media/skills/higgsfield-generate/references/marketing-avatars.md",
+    "kind": "references",
+    "title": "Avatars",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/references/marketing-brand-kits.md": {
+    "path": "media/skills/higgsfield-generate/references/marketing-brand-kits.md",
+    "kind": "references",
+    "title": "Marketing Studio Brand Kits",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/references/marketing-dtc-ads.md": {
+    "path": "media/skills/higgsfield-generate/references/marketing-dtc-ads.md",
+    "kind": "references",
+    "title": "DTC Ads Engine",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/references/marketing-modes.md": {
+    "path": "media/skills/higgsfield-generate/references/marketing-modes.md",
+    "kind": "references",
+    "title": "Marketing Studio Modes",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/references/marketing-products.md": {
+    "path": "media/skills/higgsfield-generate/references/marketing-products.md",
+    "kind": "references",
+    "title": "Products",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/references/marketing-setup-items.md": {
+    "path": "media/skills/higgsfield-generate/references/marketing-setup-items.md",
+    "kind": "references",
+    "title": "Marketing Studio Hooks And Settings",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/references/media-inputs.md": {
+    "path": "media/skills/higgsfield-generate/references/media-inputs.md",
+    "kind": "references",
+    "title": "Media Inputs",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/references/model-catalog.md": {
+    "path": "media/skills/higgsfield-generate/references/model-catalog.md",
+    "kind": "references",
+    "title": "Model Catalog",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/references/prompt-engineering.md": {
+    "path": "media/skills/higgsfield-generate/references/prompt-engineering.md",
+    "kind": "references",
+    "title": "Prompt Engineering",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/references/troubleshooting.md": {
+    "path": "media/skills/higgsfield-generate/references/troubleshooting.md",
+    "kind": "references",
+    "title": "Troubleshooting",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-generate/references/workflows.md": {
+    "path": "media/skills/higgsfield-generate/references/workflows.md",
+    "kind": "references",
+    "title": "Workflow Generation",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-marketplace-cards/SKILL.md": {
+    "path": "media/skills/higgsfield-marketplace-cards/SKILL.md",
+    "kind": "skills",
+    "title": "Marketplace Cards",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-product-photoshoot/SKILL.md": {
+    "path": "media/skills/higgsfield-product-photoshoot/SKILL.md",
+    "kind": "skills",
+    "title": "Product Photoshoot",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-soul-id/SKILL.md": {
+    "path": "media/skills/higgsfield-soul-id/SKILL.md",
+    "kind": "skills",
+    "title": "Higgsfield Soul Character",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-soul-id/references/photo-guide.md": {
+    "path": "media/skills/higgsfield-soul-id/references/photo-guide.md",
+    "kind": "references",
+    "title": "Photo Guide",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-soul-id/references/troubleshooting.md": {
+    "path": "media/skills/higgsfield-soul-id/references/troubleshooting.md",
+    "kind": "references",
+    "title": "Soul Troubleshooting",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-video-explainer/SKILL.md": {
+    "path": "media/skills/higgsfield-video-explainer/SKILL.md",
+    "kind": "skills",
+    "title": "Video explainer",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/SKILL.md": {
+    "path": "media/skills/higgsfield-websites/SKILL.md",
+    "kind": "skills",
+    "title": "Higgsfield website builder (CLI) — three product types, three flows",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/app-cover.md": {
+    "path": "media/skills/higgsfield-websites/references/app-cover.md",
+    "kind": "references",
+    "title": "App cover + OG image (3:2, Higgsfield brand style)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/app-flow.md": {
+    "path": "media/skills/higgsfield-websites/references/app-flow.md",
+    "kind": "references",
+    "title": "App flow — `type: \"app\"` (Higgsfield-integrated, Quanta)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/app-layouts.md": {
+    "path": "media/skills/higgsfield-websites/references/app-layouts.md",
+    "kind": "references",
+    "title": "app-layouts — the standard Higgsfield app layouts (`type: \"app\"` builds ONLY)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/app-quickstart.md": {
+    "path": "media/skills/higgsfield-websites/references/app-quickstart.md",
+    "kind": "references",
+    "title": "App quickstart — the working critical path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/asset-system.md": {
+    "path": "media/skills/higgsfield-websites/references/asset-system.md",
+    "kind": "references",
+    "title": "asset-system — the Higgsfield-generated visual system (Phase 2)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/auth.md": {
+    "path": "media/skills/higgsfield-websites/references/auth.md",
+    "kind": "references",
+    "title": "Skill: Auth Boundary",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/containers.md": {
+    "path": "media/skills/higgsfield-websites/references/containers.md",
+    "kind": "references",
+    "title": "Containers — heavy & long-running work",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/contest.md": {
+    "path": "media/skills/higgsfield-websites/references/contest.md",
+    "kind": "references",
+    "title": "App contest — how to enter, and how it shapes the build",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/cover-animator.md": {
+    "path": "media/skills/higgsfield-websites/references/cover-animator.md",
+    "kind": "references",
+    "title": "Cover animator (~5s reveal → `og_video_url`)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/design-recipe.md": {
+    "path": "media/skills/higgsfield-websites/references/design-recipe.md",
+    "kind": "references",
+    "title": "design-recipe — the distilled craft playbook (read on EVERY build)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/design-taste-frontend.md": {
+    "path": "media/skills/higgsfield-websites/references/design-taste-frontend.md",
+    "kind": "references",
+    "title": "tasteskill: Anti-Slop Frontend Skill",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/fnf-react.md": {
+    "path": "media/skills/higgsfield-websites/references/fnf-react.md",
+    "kind": "references",
+    "title": "Skill: FNF React",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/fnf-sdk.md": {
+    "path": "media/skills/higgsfield-websites/references/fnf-sdk.md",
+    "kind": "references",
+    "title": "Skill: FNF SDK",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/game-2d-animation.md": {
+    "path": "media/skills/higgsfield-websites/references/game-2d-animation.md",
+    "kind": "references",
+    "title": "2D Sprite Animation (video-to-spritesheet pipeline)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/game-3d-animation.md": {
+    "path": "media/skills/higgsfield-websites/references/game-3d-animation.md",
+    "kind": "references",
+    "title": "Animated 3D Characters (rigged GLB pipeline)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/game-audio.md": {
+    "path": "media/skills/higgsfield-websites/references/game-audio.md",
+    "kind": "references",
+    "title": "Game Audio",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/game-design-system.md": {
+    "path": "media/skills/higgsfield-websites/references/game-design-system.md",
+    "kind": "references",
+    "title": "GAME CREATION SYSTEM",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/game-flow.md": {
+    "path": "media/skills/higgsfield-websites/references/game-flow.md",
+    "kind": "references",
+    "title": "Game flow — `--type game`",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/game-meshy-api.md": {
+    "path": "media/skills/higgsfield-websites/references/game-meshy-api.md",
+    "kind": "references",
+    "title": "Meshy API — verified animated-character pipeline (FALLBACK ONLY)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/game-meshy-input-rules.md": {
+    "path": "media/skills/higgsfield-websites/references/game-meshy-input-rules.md",
+    "kind": "references",
+    "title": "Image→3D input rules — read BEFORE any submit",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/game-procedural-animation.md": {
+    "path": "media/skills/higgsfield-websites/references/game-procedural-animation.md",
+    "kind": "references",
+    "title": "Procedural animation — non-humanoid branch",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/game-stylization.md": {
+    "path": "media/skills/higgsfield-websites/references/game-stylization.md",
+    "kind": "references",
+    "title": "Stylization — the style contract for AI-generated game assets",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/game-textures.md": {
+    "path": "media/skills/higgsfield-websites/references/game-textures.md",
+    "kind": "references",
+    "title": "Texture Tile Factory",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/image-to-code.md": {
+    "path": "media/skills/higgsfield-websites/references/image-to-code.md",
+    "kind": "references",
+    "title": "image-to-code — implement the reference boards faithfully (Phase 3)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/quanta-design.md": {
+    "path": "media/skills/higgsfield-websites/references/quanta-design.md",
+    "kind": "references",
+    "title": "Skill: Quanta Design",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/reference-boards.md": {
+    "path": "media/skills/higgsfield-websites/references/reference-boards.md",
+    "kind": "references",
+    "title": "reference-boards — design the page as IMAGES before writing code (Phase 1)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/review-rubric.md": {
+    "path": "media/skills/higgsfield-websites/references/review-rubric.md",
+    "kind": "references",
+    "title": "review-rubric — Phase 5 mechanical gate",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/runtime-and-infra.md": {
+    "path": "media/skills/higgsfield-websites/references/runtime-and-infra.md",
+    "kind": "references",
+    "title": "Skill: Runtime And Infra",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/scroll-scrub-asset-css.md": {
+    "path": "media/skills/higgsfield-websites/references/scroll-scrub-asset-css.md",
+    "kind": "references",
+    "title": "Scroll scrub CSS asset",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/scroll-scrub-asset-react.md": {
+    "path": "media/skills/higgsfield-websites/references/scroll-scrub-asset-react.md",
+    "kind": "references",
+    "title": "Scroll scrub React asset",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/scroll-scrub-asset-video.md": {
+    "path": "media/skills/higgsfield-websites/references/scroll-scrub-asset-video.md",
+    "kind": "references",
+    "title": "Scroll scrub video helper asset",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/scroll-scrub.md": {
+    "path": "media/skills/higgsfield-websites/references/scroll-scrub.md",
+    "kind": "references",
+    "title": "scroll-scrub — the animated website (`--type website` only)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/security.md": {
+    "path": "media/skills/higgsfield-websites/references/security.md",
+    "kind": "references",
+    "title": "Security",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/seo.md": {
+    "path": "media/skills/higgsfield-websites/references/seo.md",
+    "kind": "references",
+    "title": "SEO",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/website-flow.md": {
+    "path": "media/skills/higgsfield-websites/references/website-flow.md",
+    "kind": "references",
+    "title": "Website flow — `type: \"website\"` (independent brand, phased pipeline)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/wow-catalog.md": {
+    "path": "media/skills/higgsfield-websites/references/wow-catalog.md",
+    "kind": "references",
+    "title": "wow-catalog — Tier-1 experience techniques (pick in Phase 0, build in Phase 4)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/references/wow-maker.md": {
+    "path": "media/skills/higgsfield-websites/references/wow-maker.md",
+    "kind": "references",
+    "title": "wow-maker — everything you need to make a website wow",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/scripts/fbx2glb.py": {
+    "path": "media/skills/higgsfield-websites/scripts/fbx2glb.py.txt",
+    "kind": "assets",
+    "title": "fbx2glb",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/scripts/glb_inspect.py": {
+    "path": "media/skills/higgsfield-websites/scripts/glb_inspect.py.txt",
+    "kind": "assets",
+    "title": "glb_inspect",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/scripts/glb_merge_anims.py": {
+    "path": "media/skills/higgsfield-websites/scripts/glb_merge_anims.py.txt",
+    "kind": "assets",
+    "title": "glb_merge_anims",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/scripts/glb_patch.py": {
+    "path": "media/skills/higgsfield-websites/scripts/glb_patch.py.txt",
+    "kind": "assets",
+    "title": "glb_patch",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/scripts/merge_anim_glbs.py": {
+    "path": "media/skills/higgsfield-websites/scripts/merge_anim_glbs.py.txt",
+    "kind": "assets",
+    "title": "merge_anim_glbs",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/scripts/pipeline.py": {
+    "path": "media/skills/higgsfield-websites/scripts/pipeline.py.txt",
+    "kind": "assets",
+    "title": "pipeline",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/scripts/proc_anim_dragon.py": {
+    "path": "media/skills/higgsfield-websites/scripts/proc_anim_dragon.py.txt",
+    "kind": "assets",
+    "title": "proc_anim_dragon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/scripts/proc_rig_dragon.py": {
+    "path": "media/skills/higgsfield-websites/scripts/proc_rig_dragon.py.txt",
+    "kind": "assets",
+    "title": "proc_rig_dragon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/scripts/proc_weights.py": {
+    "path": "media/skills/higgsfield-websites/scripts/proc_weights.py.txt",
+    "kind": "assets",
+    "title": "proc_weights",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/scripts/rig_transfer.py": {
+    "path": "media/skills/higgsfield-websites/scripts/rig_transfer.py.txt",
+    "kind": "assets",
+    "title": "rig_transfer",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-websites/scripts/seamless.py": {
+    "path": "media/skills/higgsfield-websites/scripts/seamless.py.txt",
+    "kind": "assets",
+    "title": "seamless",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-youtube-thumbnail/SKILL.md": {
+    "path": "media/skills/higgsfield-youtube-thumbnail/SKILL.md",
+    "kind": "skills",
+    "title": "Higgsfield YouTube Thumbnail",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-youtube-thumbnail/agents/openai.yaml": {
+    "path": "media/skills/higgsfield-youtube-thumbnail/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-youtube-thumbnail/references/text-overlay-bake.md": {
+    "path": "media/skills/higgsfield-youtube-thumbnail/references/text-overlay-bake.md",
+    "kind": "references",
+    "title": "MrBeast text overlay & bake (HTML/CSS + canvas)",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/higgsfield-youtube-thumbnail/references/thumbnail-frameworks.md": {
+    "path": "media/skills/higgsfield-youtube-thumbnail/references/thumbnail-frameworks.md",
+    "kind": "references",
+    "title": "Thumbnail frameworks — the concept layer",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/SKILL.md": {
+    "path": "media/skills/remotion-best-practices/SKILL.md",
+    "kind": "skills",
+    "title": "Preserve user changes",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-captions/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-captions/REFERENCE.md",
+    "kind": "references",
+    "title": "Generating captions",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-captions/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-captions/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-captions/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-captions/display-captions.md": {
+    "path": "media/skills/remotion-best-practices/remotion-captions/display-captions.md",
+    "kind": "references",
+    "title": "Displaying captions in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-captions/import-srt-captions.md": {
+    "path": "media/skills/remotion-best-practices/remotion-captions/import-srt-captions.md",
+    "kind": "references",
+    "title": "Importing .srt subtitles into Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-captions/transcribe-captions.md": {
+    "path": "media/skills/remotion-best-practices/remotion-captions/transcribe-captions.md",
+    "kind": "references",
+    "title": "Transcribing audio",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-create/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-create/REFERENCE.md",
+    "kind": "references",
+    "title": "Scaffold a project",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-create/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-create/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-create/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-create/tailwind.md": {
+    "path": "media/skills/remotion-best-practices/remotion-create/tailwind.md",
+    "kind": "references",
+    "title": "tailwind",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-create/video-layout.md": {
+    "path": "media/skills/remotion-best-practices/remotion-create/video-layout.md",
+    "kind": "references",
+    "title": "video-layout",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-docs/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-docs/REFERENCE.md",
+    "kind": "references",
+    "title": "Searching the docs",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-docs/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-docs/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-docs/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-interactivity/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-interactivity/REFERENCE.md",
+    "kind": "references",
+    "title": "Make an HTML element interactive using `Interactive`",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-interactivity/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-interactivity/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-interactivity/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/REFERENCE.md",
+    "kind": "references",
+    "title": "Remotion Maps",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/TECHNIQUE.md",
+    "kind": "references",
+    "title": "CesiumJS — 3D flyovers in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
+    "kind": "assets",
+    "title": "CesiumFlythrough",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/cesium-path.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/cesium-path.json",
+    "kind": "assets",
+    "title": "cesium-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/city-path.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/city-path.json",
+    "kind": "assets",
+    "title": "city-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/example-Root.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/example-Root.tsx",
+    "kind": "assets",
+    "title": "example-Root",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/flight-path.ts": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/flight-path.ts",
+    "kind": "assets",
+    "title": "flight-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/sample-river.geojson": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/sample-river.geojson",
+    "kind": "assets",
+    "title": "sample-river",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-data-sources.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-data-sources.md",
+    "kind": "references",
+    "title": "Flyover data sources",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
+    "kind": "references",
+    "title": "3D Flyover — architecture reference",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-troubleshooting.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-troubleshooting.md",
+    "kind": "references",
+    "title": "3D Flyover — troubleshooting",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs",
+    "kind": "assets",
+    "title": "prep-cesium-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/TECHNIQUE.md",
+    "kind": "references",
+    "title": "Core rules",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+    "kind": "references",
+    "title": "Moving Map Render Stability",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maplibre/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maplibre/TECHNIQUE.md",
+    "kind": "references",
+    "title": "Core rules",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maplibre/references/render-stability.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+    "kind": "references",
+    "title": "Moving Map Render Stability",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/TECHNIQUE.md",
+    "kind": "references",
+    "title": "MapTiler maps in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx",
+    "kind": "assets",
+    "title": "CountryLabel",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
+    "kind": "assets",
+    "title": "MapTilerVectorElement",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx",
+    "kind": "assets",
+    "title": "RiverReveal",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/example-Root.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/example-Root.tsx",
+    "kind": "assets",
+    "title": "example-Root",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+    "kind": "assets",
+    "title": "country-meta",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json",
+    "kind": "assets",
+    "title": "yarlung-flow",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/tokens.ts": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/tokens.ts",
+    "kind": "assets",
+    "title": "tokens",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-data-sources.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-data-sources.md",
+    "kind": "references",
+    "title": "Map element data sources",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md",
+    "kind": "references",
+    "title": "Map Explainer — architecture reference",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-geo-prep.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-geo-prep.md",
+    "kind": "references",
+    "title": "Map Explainer — basemap & geo prep",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/render-stability.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+    "kind": "references",
+    "title": "Moving Map Render Stability",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs",
+    "kind": "assets",
+    "title": "prep-geo",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-maps/techniques/static-map/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/static-map/TECHNIQUE.md",
+    "kind": "references",
+    "title": "Static map",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/3d.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/3d.md",
+    "kind": "references",
+    "title": "Using Three.js and React Three Fiber in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/REFERENCE.md",
+    "kind": "references",
+    "title": "Preserve user changes",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/audio-visualization.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/audio-visualization.md",
+    "kind": "references",
+    "title": "Audio Visualization in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/audio.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/audio.md",
+    "kind": "references",
+    "title": "Using audio in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/calculate-metadata.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/calculate-metadata.md",
+    "kind": "references",
+    "title": "Using calculateMetadata",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/compositions.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/compositions.md",
+    "kind": "references",
+    "title": "Default Props and scaffold metadata",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/cropping.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/cropping.md",
+    "kind": "references",
+    "title": "Cropping",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/effects.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/effects.md",
+    "kind": "references",
+    "title": "Usage",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/embedding-videos.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/embedding-videos.md",
+    "kind": "references",
+    "title": "Using videos in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/ffmpeg.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/ffmpeg.md",
+    "kind": "references",
+    "title": "FFmpeg in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/gifs.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/gifs.md",
+    "kind": "references",
+    "title": "Using Animated images in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/google-fonts.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/google-fonts.md",
+    "kind": "references",
+    "title": "Using fonts in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/html-in-canvas.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/html-in-canvas.md",
+    "kind": "references",
+    "title": "Using `<HtmlInCanvas>` in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/images.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/images.md",
+    "kind": "references",
+    "title": "Sizing and positioning",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/light-leaks.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/light-leaks.md",
+    "kind": "references",
+    "title": "Light Leaks",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/local-fonts.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/local-fonts.md",
+    "kind": "references",
+    "title": "local-fonts",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/lottie.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/lottie.md",
+    "kind": "references",
+    "title": "Using Lottie Animations in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/measuring-dom-nodes.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/measuring-dom-nodes.md",
+    "kind": "references",
+    "title": "Measuring DOM nodes in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/measuring-text.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/measuring-text.md",
+    "kind": "references",
+    "title": "Measuring text in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/multi-scene-video.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/multi-scene-video.md",
+    "kind": "references",
+    "title": "multi-scene-video",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/parameters.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/parameters.md",
+    "kind": "references",
+    "title": "Color picker",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/REFERENCE.md",
+    "kind": "references",
+    "title": "Remotion Maps",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/TECHNIQUE.md",
+    "kind": "references",
+    "title": "CesiumJS — 3D flyovers in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
+    "kind": "assets",
+    "title": "CesiumFlythrough",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/cesium-path.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/cesium-path.json",
+    "kind": "assets",
+    "title": "cesium-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/city-path.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/city-path.json",
+    "kind": "assets",
+    "title": "city-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/example-Root.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/example-Root.tsx",
+    "kind": "assets",
+    "title": "example-Root",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/flight-path.ts": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/flight-path.ts",
+    "kind": "assets",
+    "title": "flight-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/sample-river.geojson": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/sample-river.geojson",
+    "kind": "assets",
+    "title": "sample-river",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/references/3d-data-sources.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-data-sources.md",
+    "kind": "references",
+    "title": "Flyover data sources",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
+    "kind": "references",
+    "title": "3D Flyover — architecture reference",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/references/3d-troubleshooting.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-troubleshooting.md",
+    "kind": "references",
+    "title": "3D Flyover — troubleshooting",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs",
+    "kind": "assets",
+    "title": "prep-cesium-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/TECHNIQUE.md",
+    "kind": "references",
+    "title": "Core rules",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/mapbox/references/render-stability.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+    "kind": "references",
+    "title": "Moving Map Render Stability",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maplibre/TECHNIQUE.md",
+    "kind": "references",
+    "title": "Core rules",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maplibre/references/render-stability.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+    "kind": "references",
+    "title": "Moving Map Render Stability",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/TECHNIQUE.md",
+    "kind": "references",
+    "title": "MapTiler maps in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx",
+    "kind": "assets",
+    "title": "CountryLabel",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
+    "kind": "assets",
+    "title": "MapTilerVectorElement",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx",
+    "kind": "assets",
+    "title": "RiverReveal",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/example-Root.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/example-Root.tsx",
+    "kind": "assets",
+    "title": "example-Root",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+    "kind": "assets",
+    "title": "country-meta",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json",
+    "kind": "assets",
+    "title": "yarlung-flow",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/tokens.ts": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/tokens.ts",
+    "kind": "assets",
+    "title": "tokens",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/map-data-sources.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-data-sources.md",
+    "kind": "references",
+    "title": "Map element data sources",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md",
+    "kind": "references",
+    "title": "Map Explainer — architecture reference",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/map-geo-prep.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-geo-prep.md",
+    "kind": "references",
+    "title": "Map Explainer — basemap & geo prep",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/render-stability.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+    "kind": "references",
+    "title": "Moving Map Render Stability",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs",
+    "kind": "assets",
+    "title": "prep-geo",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/static-map/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/static-map/TECHNIQUE.md",
+    "kind": "references",
+    "title": "Static map",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/sequencing.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/sequencing.md",
+    "kind": "references",
+    "title": "Premounting",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/sfx.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/sfx.md",
+    "kind": "references",
+    "title": "sfx",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/silence-detection.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/silence-detection.md",
+    "kind": "references",
+    "title": "Adaptive Silence Detection",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/text-highlights.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/text-highlights.md",
+    "kind": "references",
+    "title": "Text highlights",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/timing.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/timing.md",
+    "kind": "references",
+    "title": "Studio-editable animation patterns",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/transitions.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/transitions.md",
+    "kind": "references",
+    "title": "TransitionSeries",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/video-editing.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/video-editing.md",
+    "kind": "references",
+    "title": "Independently positioned clips",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-markup/voiceover.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/voiceover.md",
+    "kind": "references",
+    "title": "Adding AI voiceover to a Remotion composition",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-multimedia/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-multimedia/REFERENCE.md",
+    "kind": "references",
+    "title": "Getting audio duration",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-multimedia/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-multimedia/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-multimedia/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-multimedia/get-audio-duration.md": {
+    "path": "media/skills/remotion-best-practices/remotion-multimedia/get-audio-duration.md",
+    "kind": "references",
+    "title": "Getting audio duration with Mediabunny",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-multimedia/get-video-dimensions.md": {
+    "path": "media/skills/remotion-best-practices/remotion-multimedia/get-video-dimensions.md",
+    "kind": "references",
+    "title": "Getting video dimensions with Mediabunny",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-multimedia/get-video-duration.md": {
+    "path": "media/skills/remotion-best-practices/remotion-multimedia/get-video-duration.md",
+    "kind": "references",
+    "title": "Getting video duration with Mediabunny",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-render/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-render/REFERENCE.md",
+    "kind": "references",
+    "title": "General rendering strategy",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-render/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-render/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-render/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-render/transparent-videos.md": {
+    "path": "media/skills/remotion-best-practices/remotion-render/transparent-videos.md",
+    "kind": "references",
+    "title": "Rendering Transparent Videos",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-saas/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-saas/REFERENCE.md",
+    "kind": "references",
+    "title": "Choosing a template or a framework",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-saas/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-saas/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-saas/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-saas/framework.md": {
+    "path": "media/skills/remotion-best-practices/remotion-saas/framework.md",
+    "kind": "references",
+    "title": "framework",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-saas/player.md": {
+    "path": "media/skills/remotion-best-practices/remotion-saas/player.md",
+    "kind": "references",
+    "title": "player",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-saas/rendering.md": {
+    "path": "media/skills/remotion-best-practices/remotion-saas/rendering.md",
+    "kind": "references",
+    "title": "Comparison of SSR methods",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-studio/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-studio/REFERENCE.md",
+    "kind": "references",
+    "title": "Useful flags",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-studio/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-studio/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-studio/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-upgrade/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-upgrade/REFERENCE.md",
+    "kind": "references",
+    "title": "Upgrade Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-upgrade/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-upgrade/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-best-practices/remotion-upgrade/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-captions/SKILL.md": {
+    "path": "media/skills/remotion-best-practices/remotion-captions/REFERENCE.md",
+    "kind": "skills",
+    "title": "Generating captions",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-captions/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-captions/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-captions/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-captions/display-captions.md": {
+    "path": "media/skills/remotion-best-practices/remotion-captions/display-captions.md",
+    "kind": "references",
+    "title": "Displaying captions in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-captions/import-srt-captions.md": {
+    "path": "media/skills/remotion-best-practices/remotion-captions/import-srt-captions.md",
+    "kind": "references",
+    "title": "Importing .srt subtitles into Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-captions/transcribe-captions.md": {
+    "path": "media/skills/remotion-best-practices/remotion-captions/transcribe-captions.md",
+    "kind": "references",
+    "title": "Transcribing audio",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-create/SKILL.md": {
+    "path": "media/skills/remotion-create/SKILL.md",
+    "kind": "skills",
+    "title": "Scaffold a project",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-create/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-create/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-create/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-create/tailwind.md": {
+    "path": "media/skills/remotion-best-practices/remotion-create/tailwind.md",
+    "kind": "references",
+    "title": "tailwind",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-create/video-layout.md": {
+    "path": "media/skills/remotion-best-practices/remotion-create/video-layout.md",
+    "kind": "references",
+    "title": "video-layout",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-docs/SKILL.md": {
+    "path": "media/skills/remotion-docs/SKILL.md",
+    "kind": "skills",
+    "title": "Searching the docs",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-docs/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-docs/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-docs/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-interactivity/SKILL.md": {
+    "path": "media/skills/remotion-best-practices/remotion-interactivity/REFERENCE.md",
+    "kind": "skills",
+    "title": "Make an HTML element interactive using `Interactive`",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-interactivity/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-interactivity/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-interactivity/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/SKILL.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/REFERENCE.md",
+    "kind": "skills",
+    "title": "Remotion Maps",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/cesium/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/TECHNIQUE.md",
+    "kind": "references",
+    "title": "CesiumJS — 3D flyovers in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
+    "kind": "assets",
+    "title": "CesiumFlythrough",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/cesium/assets/cesium-path.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/cesium-path.json",
+    "kind": "assets",
+    "title": "cesium-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/cesium/assets/city-path.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/city-path.json",
+    "kind": "assets",
+    "title": "city-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/cesium/assets/example-Root.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/example-Root.tsx",
+    "kind": "assets",
+    "title": "example-Root",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/cesium/assets/flight-path.ts": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/flight-path.ts",
+    "kind": "assets",
+    "title": "flight-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/cesium/assets/sample-river.geojson": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/sample-river.geojson",
+    "kind": "assets",
+    "title": "sample-river",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/cesium/references/3d-data-sources.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-data-sources.md",
+    "kind": "references",
+    "title": "Flyover data sources",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
+    "kind": "references",
+    "title": "3D Flyover — architecture reference",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/cesium/references/3d-troubleshooting.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-troubleshooting.md",
+    "kind": "references",
+    "title": "3D Flyover — troubleshooting",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs",
+    "kind": "assets",
+    "title": "prep-cesium-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/mapbox/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/TECHNIQUE.md",
+    "kind": "references",
+    "title": "Core rules",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/mapbox/references/render-stability.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+    "kind": "references",
+    "title": "Moving Map Render Stability",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maplibre/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maplibre/TECHNIQUE.md",
+    "kind": "references",
+    "title": "Core rules",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maplibre/references/render-stability.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+    "kind": "references",
+    "title": "Moving Map Render Stability",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/TECHNIQUE.md",
+    "kind": "references",
+    "title": "MapTiler maps in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx",
+    "kind": "assets",
+    "title": "CountryLabel",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
+    "kind": "assets",
+    "title": "MapTilerVectorElement",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx",
+    "kind": "assets",
+    "title": "RiverReveal",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/assets/example-Root.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/example-Root.tsx",
+    "kind": "assets",
+    "title": "example-Root",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+    "kind": "assets",
+    "title": "country-meta",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json",
+    "kind": "assets",
+    "title": "yarlung-flow",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/assets/tokens.ts": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/tokens.ts",
+    "kind": "assets",
+    "title": "tokens",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/references/map-data-sources.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-data-sources.md",
+    "kind": "references",
+    "title": "Map element data sources",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md",
+    "kind": "references",
+    "title": "Map Explainer — architecture reference",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/references/map-geo-prep.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-geo-prep.md",
+    "kind": "references",
+    "title": "Map Explainer — basemap & geo prep",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/references/render-stability.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+    "kind": "references",
+    "title": "Moving Map Render Stability",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs",
+    "kind": "assets",
+    "title": "prep-geo",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-maps/techniques/static-map/TECHNIQUE.md": {
+    "path": "media/skills/remotion-maps/techniques/static-map/TECHNIQUE.md",
+    "kind": "references",
+    "title": "Static map",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/3d.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/3d.md",
+    "kind": "references",
+    "title": "Using Three.js and React Three Fiber in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/SKILL.md": {
+    "path": "media/skills/remotion-markup/SKILL.md",
+    "kind": "skills",
+    "title": "Preserve user changes",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/audio-visualization.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/audio-visualization.md",
+    "kind": "references",
+    "title": "Audio Visualization in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/audio.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/audio.md",
+    "kind": "references",
+    "title": "Using audio in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/calculate-metadata.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/calculate-metadata.md",
+    "kind": "references",
+    "title": "Using calculateMetadata",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/compositions.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/compositions.md",
+    "kind": "references",
+    "title": "Default Props and scaffold metadata",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/cropping.md": {
+    "path": "media/skills/remotion-markup/cropping.md",
+    "kind": "references",
+    "title": "Cropping",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/effects.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/effects.md",
+    "kind": "references",
+    "title": "Usage",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/embedding-videos.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/embedding-videos.md",
+    "kind": "references",
+    "title": "Using videos in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/ffmpeg.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/ffmpeg.md",
+    "kind": "references",
+    "title": "FFmpeg in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/gifs.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/gifs.md",
+    "kind": "references",
+    "title": "Using Animated images in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/google-fonts.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/google-fonts.md",
+    "kind": "references",
+    "title": "Using fonts in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/html-in-canvas.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/html-in-canvas.md",
+    "kind": "references",
+    "title": "Using `<HtmlInCanvas>` in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/images.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/images.md",
+    "kind": "references",
+    "title": "Sizing and positioning",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/light-leaks.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/light-leaks.md",
+    "kind": "references",
+    "title": "Light Leaks",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/local-fonts.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/local-fonts.md",
+    "kind": "references",
+    "title": "local-fonts",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/lottie.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/lottie.md",
+    "kind": "references",
+    "title": "Using Lottie Animations in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/measuring-dom-nodes.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/measuring-dom-nodes.md",
+    "kind": "references",
+    "title": "Measuring DOM nodes in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/measuring-text.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/measuring-text.md",
+    "kind": "references",
+    "title": "Measuring text in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/multi-scene-video.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/multi-scene-video.md",
+    "kind": "references",
+    "title": "multi-scene-video",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/parameters.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/parameters.md",
+    "kind": "references",
+    "title": "Color picker",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/REFERENCE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/REFERENCE.md",
+    "kind": "references",
+    "title": "Remotion Maps",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/TECHNIQUE.md",
+    "kind": "references",
+    "title": "CesiumJS — 3D flyovers in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
+    "kind": "assets",
+    "title": "CesiumFlythrough",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/cesium/assets/cesium-path.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/cesium-path.json",
+    "kind": "assets",
+    "title": "cesium-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/cesium/assets/city-path.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/city-path.json",
+    "kind": "assets",
+    "title": "city-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/cesium/assets/example-Root.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/example-Root.tsx",
+    "kind": "assets",
+    "title": "example-Root",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/cesium/assets/flight-path.ts": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/flight-path.ts",
+    "kind": "assets",
+    "title": "flight-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/cesium/assets/sample-river.geojson": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/sample-river.geojson",
+    "kind": "assets",
+    "title": "sample-river",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/cesium/references/3d-data-sources.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-data-sources.md",
+    "kind": "references",
+    "title": "Flyover data sources",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
+    "kind": "references",
+    "title": "3D Flyover — architecture reference",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/cesium/references/3d-troubleshooting.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-troubleshooting.md",
+    "kind": "references",
+    "title": "3D Flyover — troubleshooting",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs",
+    "kind": "assets",
+    "title": "prep-cesium-path",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/TECHNIQUE.md",
+    "kind": "references",
+    "title": "Core rules",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/mapbox/references/render-stability.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+    "kind": "references",
+    "title": "Moving Map Render Stability",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maplibre/TECHNIQUE.md",
+    "kind": "references",
+    "title": "Core rules",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maplibre/references/render-stability.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+    "kind": "references",
+    "title": "Moving Map Render Stability",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/TECHNIQUE.md",
+    "kind": "references",
+    "title": "MapTiler maps in Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx",
+    "kind": "assets",
+    "title": "CountryLabel",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
+    "kind": "assets",
+    "title": "MapTilerVectorElement",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx",
+    "kind": "assets",
+    "title": "RiverReveal",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/assets/example-Root.tsx": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/example-Root.tsx",
+    "kind": "assets",
+    "title": "example-Root",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+    "kind": "assets",
+    "title": "country-meta",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json",
+    "kind": "assets",
+    "title": "yarlung-flow",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/assets/tokens.ts": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/tokens.ts",
+    "kind": "assets",
+    "title": "tokens",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/references/map-data-sources.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-data-sources.md",
+    "kind": "references",
+    "title": "Map element data sources",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md",
+    "kind": "references",
+    "title": "Map Explainer — architecture reference",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/references/map-geo-prep.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-geo-prep.md",
+    "kind": "references",
+    "title": "Map Explainer — basemap & geo prep",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/references/render-stability.md": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+    "kind": "references",
+    "title": "Moving Map Render Stability",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs": {
+    "path": "media/skills/remotion-best-practices/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs",
+    "kind": "assets",
+    "title": "prep-geo",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/remotion-maps/techniques/static-map/TECHNIQUE.md": {
+    "path": "media/skills/remotion-markup/remotion-maps/techniques/static-map/TECHNIQUE.md",
+    "kind": "references",
+    "title": "Static map",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/sequencing.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/sequencing.md",
+    "kind": "references",
+    "title": "Premounting",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/sfx.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/sfx.md",
+    "kind": "references",
+    "title": "sfx",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/silence-detection.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/silence-detection.md",
+    "kind": "references",
+    "title": "Adaptive Silence Detection",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/text-highlights.md": {
+    "path": "media/skills/remotion-markup/text-highlights.md",
+    "kind": "references",
+    "title": "Text highlights",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/timing.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/timing.md",
+    "kind": "references",
+    "title": "Studio-editable animation patterns",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/transitions.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/transitions.md",
+    "kind": "references",
+    "title": "TransitionSeries",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/video-editing.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/video-editing.md",
+    "kind": "references",
+    "title": "Independently positioned clips",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-markup/voiceover.md": {
+    "path": "media/skills/remotion-best-practices/remotion-markup/voiceover.md",
+    "kind": "references",
+    "title": "Adding AI voiceover to a Remotion composition",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-multimedia/SKILL.md": {
+    "path": "media/skills/remotion-best-practices/remotion-multimedia/REFERENCE.md",
+    "kind": "skills",
+    "title": "Getting audio duration",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-multimedia/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-multimedia/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-multimedia/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-multimedia/get-audio-duration.md": {
+    "path": "media/skills/remotion-best-practices/remotion-multimedia/get-audio-duration.md",
+    "kind": "references",
+    "title": "Getting audio duration with Mediabunny",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-multimedia/get-video-dimensions.md": {
+    "path": "media/skills/remotion-best-practices/remotion-multimedia/get-video-dimensions.md",
+    "kind": "references",
+    "title": "Getting video dimensions with Mediabunny",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-multimedia/get-video-duration.md": {
+    "path": "media/skills/remotion-best-practices/remotion-multimedia/get-video-duration.md",
+    "kind": "references",
+    "title": "Getting video duration with Mediabunny",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-render/SKILL.md": {
+    "path": "media/skills/remotion-best-practices/remotion-render/REFERENCE.md",
+    "kind": "skills",
+    "title": "General rendering strategy",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-render/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-render/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-render/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-render/transparent-videos.md": {
+    "path": "media/skills/remotion-best-practices/remotion-render/transparent-videos.md",
+    "kind": "references",
+    "title": "Rendering Transparent Videos",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-saas/SKILL.md": {
+    "path": "media/skills/remotion-best-practices/remotion-saas/REFERENCE.md",
+    "kind": "skills",
+    "title": "Choosing a template or a framework",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-saas/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-saas/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-saas/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-saas/framework.md": {
+    "path": "media/skills/remotion-best-practices/remotion-saas/framework.md",
+    "kind": "references",
+    "title": "framework",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-saas/player.md": {
+    "path": "media/skills/remotion-best-practices/remotion-saas/player.md",
+    "kind": "references",
+    "title": "player",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-saas/rendering.md": {
+    "path": "media/skills/remotion-best-practices/remotion-saas/rendering.md",
+    "kind": "references",
+    "title": "Comparison of SSR methods",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-studio/SKILL.md": {
+    "path": "media/skills/remotion-best-practices/remotion-studio/REFERENCE.md",
+    "kind": "skills",
+    "title": "Useful flags",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-studio/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-studio/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-studio/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-upgrade/SKILL.md": {
+    "path": "media/skills/remotion-best-practices/remotion-upgrade/REFERENCE.md",
+    "kind": "skills",
+    "title": "Upgrade Remotion",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-upgrade/agents/openai.yaml": {
+    "path": "media/skills/remotion-best-practices/remotion-upgrade/agents/openai.yaml",
+    "kind": "assets",
+    "title": "openai",
+    "lifecycle": "tool-snapshot"
+  },
+  "media/skills/remotion-upgrade/assets/remotion-icon.png": {
+    "path": "media/skills/remotion-best-practices/assets/remotion-icon.png",
+    "kind": "assets",
+    "title": "remotion-icon",
+    "lifecycle": "tool-snapshot"
+  }
+}

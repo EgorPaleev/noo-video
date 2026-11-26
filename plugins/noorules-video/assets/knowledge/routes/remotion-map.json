@@ -1,0 +1,19 @@
+{
+  "type": "remotion-map",
+  "title": "Карта в Remotion",
+  "inputs": [
+    "video-plan",
+    "map-data"
+  ],
+  "output": "animation-change",
+  "materials": [
+    {
+      "id": "media/skills/remotion-maps/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/remotion-best-practices/remotion-maps/REFERENCE.md",
+      "kind": "skills",
+      "title": "Remotion Maps",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

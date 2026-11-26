@@ -1,0 +1,18 @@
+{
+  "type": "media-identity",
+  "title": "Согласованный образ персонажа",
+  "inputs": [
+    "media-brief"
+  ],
+  "output": "character-plan",
+  "materials": [
+    {
+      "id": "media/skills/higgsfield-soul-id/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/higgsfield-soul-id/SKILL.md",
+      "kind": "skills",
+      "title": "Higgsfield Soul Character",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "noorules-video",
+  "version": "0.4.6",
+  "description": "Сценарии, видеопродакшен, Higgsfield и Remotion."
+}

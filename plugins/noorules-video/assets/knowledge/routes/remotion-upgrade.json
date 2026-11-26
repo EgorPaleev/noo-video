@@ -1,0 +1,18 @@
+{
+  "type": "remotion-upgrade",
+  "title": "Обновление Remotion",
+  "inputs": [
+    "project-evidence"
+  ],
+  "output": "change-set",
+  "materials": [
+    {
+      "id": "media/skills/remotion-upgrade/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/remotion-best-practices/remotion-upgrade/REFERENCE.md",
+      "kind": "skills",
+      "title": "Upgrade Remotion",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

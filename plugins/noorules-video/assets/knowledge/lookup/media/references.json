@@ -1,0 +1,107 @@
+{
+  "media/references/film-director/CLAUDE_PRODUCT_FILM.md": {
+    "path": "media/references/film-director/CLAUDE_PRODUCT_FILM.md",
+    "kind": "references",
+    "title": "CLAUDE — React + Remotion Desktop Product Film"
+  },
+  "media/references/film-director/CLAUDE_PRODUCT_FILM_V5.md": {
+    "path": "media/references/film-director/CLAUDE_PRODUCT_FILM_V5.md",
+    "kind": "references",
+    "title": "NOOLINK — V5 PRODUCT FILM DIRECTIVE"
+  },
+  "media/references/film-director/CLAUDE_V4_MOTION_PROMPT.md": {
+    "path": "media/references/film-director/CLAUDE_V4_MOTION_PROMPT.md",
+    "kind": "references",
+    "title": "NOOLINK — V4 MOTION / LIFE PASS"
+  },
+  "media/references/film-director/DESIGN_TOKENS_AUDIT.md": {
+    "path": "media/references/film-director/DESIGN_TOKENS_AUDIT.md",
+    "kind": "references",
+    "title": "DESIGN TOKENS AUDIT"
+  },
+  "media/references/film-director/DESKTOP_CAMERA_SYSTEM.md": {
+    "path": "media/references/film-director/DESKTOP_CAMERA_SYSTEM.md",
+    "kind": "references",
+    "title": "DESKTOP CAMERA SYSTEM"
+  },
+  "media/references/film-director/DESKTOP_REACT_IMPLEMENTATION.md": {
+    "path": "media/references/film-director/DESKTOP_REACT_IMPLEMENTATION.md",
+    "kind": "references",
+    "title": "DESKTOP REACT IMPLEMENTATION CONTRACT"
+  },
+  "media/references/film-director/DIRECTOR_MODE.md": {
+    "path": "media/references/film-director/DIRECTOR_MODE.md",
+    "kind": "references",
+    "title": "DIRECTOR MODE"
+  },
+  "media/references/film-director/FRAME_TIMING_REFERENCE.md": {
+    "path": "media/references/film-director/FRAME_TIMING_REFERENCE.md",
+    "kind": "references",
+    "title": "60 FPS TIMING REFERENCE"
+  },
+  "media/references/film-director/MOTION_PLAN.md": {
+    "path": "media/references/film-director/MOTION_PLAN.md",
+    "kind": "references",
+    "title": "MOTION PLAN"
+  },
+  "media/references/film-director/PRODUCT_FILM_STRUCTURE.md": {
+    "path": "media/references/film-director/PRODUCT_FILM_STRUCTURE.md",
+    "kind": "references",
+    "title": "PRODUCT FILM STRUCTURE"
+  },
+  "media/references/film-director/PRODUCT_SCREEN_INVENTORY.md": {
+    "path": "media/references/film-director/PRODUCT_SCREEN_INVENTORY.md",
+    "kind": "references",
+    "title": "PRODUCT SCREEN INVENTORY"
+  },
+  "media/references/film-director/README.md": {
+    "path": "media/references/film-director/README.md",
+    "kind": "references",
+    "title": "React + Remotion Desktop Product Film System — Director Edition"
+  },
+  "media/references/film-director/REFERENCE_ASSET_USAGE.md": {
+    "path": "media/references/film-director/REFERENCE_ASSET_USAGE.md",
+    "kind": "references",
+    "title": "REFERENCE ASSET USAGE"
+  },
+  "media/references/film-director/REFERENCE_DIRECTORIAL_ANALYSIS.md": {
+    "path": "media/references/film-director/REFERENCE_DIRECTORIAL_ANALYSIS.md",
+    "kind": "references",
+    "title": "REFERENCE DIRECTORIAL ANALYSIS"
+  },
+  "media/references/film-director/REFERENCE_SHOT_BREAKDOWN.md": {
+    "path": "media/references/film-director/REFERENCE_SHOT_BREAKDOWN.md",
+    "kind": "references",
+    "title": "REFERENCE SHOT BREAKDOWN"
+  },
+  "media/references/film-director/REFERENCE_TO_PRODUCT_TRANSLATION.md": {
+    "path": "media/references/film-director/REFERENCE_TO_PRODUCT_TRANSLATION.md",
+    "kind": "references",
+    "title": "REFERENCE → PRODUCT TRANSLATION"
+  },
+  "media/references/film-director/RENDER_REVIEW.md": {
+    "path": "media/references/film-director/RENDER_REVIEW.md",
+    "kind": "references",
+    "title": "RENDER REVIEW"
+  },
+  "media/references/film-director/SCENE_DESIGN_GATE.md": {
+    "path": "media/references/film-director/SCENE_DESIGN_GATE.md",
+    "kind": "references",
+    "title": "SCENE DESIGN GATE"
+  },
+  "media/references/film-director/SHOT_MAPPING.md": {
+    "path": "media/references/film-director/SHOT_MAPPING.md",
+    "kind": "references",
+    "title": "SHOT MAPPING"
+  },
+  "media/references/film-director/V4_MOTION_AUDIT.md": {
+    "path": "media/references/film-director/V4_MOTION_AUDIT.md",
+    "kind": "references",
+    "title": "MOTION AUDIT"
+  },
+  "media/references/film-director/V4_SHOT_PLAN.md": {
+    "path": "media/references/film-director/V4_SHOT_PLAN.md",
+    "kind": "references",
+    "title": "SHOT PLAN"
+  }
+}

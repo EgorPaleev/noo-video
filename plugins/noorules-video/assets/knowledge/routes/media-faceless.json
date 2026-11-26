@@ -1,0 +1,18 @@
+{
+  "type": "media-faceless",
+  "title": "Видео без ведущего в кадре",
+  "inputs": [
+    "media-brief"
+  ],
+  "output": "video-plan",
+  "materials": [
+    {
+      "id": "media/skills/higgsfield-faceless-video/SKILL.md",
+      "load": "on-demand",
+      "path": "media/skills/higgsfield-faceless-video/SKILL.md",
+      "kind": "skills",
+      "title": "Faceless video",
+      "lifecycle": "tool-snapshot"
+    }
+  ]
+}

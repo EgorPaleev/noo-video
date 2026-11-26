@@ -1,0 +1,28 @@
+# Типы задач NooRules
+
+- [discovery](routes/discovery.json) · Проработка проекта
+- [analysis](routes/analysis.json) · Анализ функционального кейса
+- [docs](routes/docs.json) · Документация проекта
+- [research](routes/research.json) · Литературный обзор и исследование
+- [product-video](routes/product-video.json) · Продуктовое видео
+- [media-generation](routes/media-generation.json) · Генерация медиа
+- [remotion-create](routes/remotion-create.json) · Инициализация Remotion
+- [remotion-animation](routes/remotion-animation.json) · Анимация в Remotion
+- [remotion-captions](routes/remotion-captions.json) · Субтитры в Remotion
+- [remotion-reference](routes/remotion-reference.json) · Справка по Remotion
+- [remotion-interaction](routes/remotion-interaction.json) · Интерактивность Remotion
+- [remotion-map](routes/remotion-map.json) · Карта в Remotion
+- [remotion-media](routes/remotion-media.json) · Медиа в Remotion
+- [remotion-render](routes/remotion-render.json) · Рендер Remotion
+- [remotion-saas](routes/remotion-saas.json) · Встраивание Remotion в SaaS
+- [remotion-studio](routes/remotion-studio.json) · Проверка в Remotion Studio
+- [remotion-upgrade](routes/remotion-upgrade.json) · Обновление Remotion
+- [media-brandkit](routes/media-brandkit.json) · Бренд-система и брендбук
+- [media-faceless](routes/media-faceless.json) · Видео без ведущего в кадре
+- [media-marketplace-cards](routes/media-marketplace-cards.json) · Карточки маркетплейса
+- [media-photoshoot](routes/media-photoshoot.json) · Предметная съёмка
+- [media-identity](routes/media-identity.json) · Согласованный образ персонажа
+- [media-explainer](routes/media-explainer.json) · Объясняющее видео
+- [media-website](routes/media-website.json) · Медиа и взаимодействия для веб-страницы
+- [media-thumbnail](routes/media-thumbnail.json) · Обложка YouTube
+- [model-selection](routes/model-selection.json) · Подбор модели для задачи или этапов

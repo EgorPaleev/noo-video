@@ -1,0 +1,58 @@
+{
+  "mobile/references/projects/nootinder-mobile/docs/adr/0001-modular-feature-api-impl.md": {
+    "path": "mobile/references/projects/nootinder-mobile/docs/adr/0001-modular-feature-api-impl.md",
+    "kind": "references",
+    "title": "0001. Modular feature api/impl split",
+    "scope": "nootinder-mobile",
+    "lifecycle": "project-snapshot"
+  },
+  "mobile/references/projects/nootinder-mobile/docs/adr/0002-feature-layered-architecture.md": {
+    "path": "mobile/references/projects/nootinder-mobile/docs/adr/0002-feature-layered-architecture.md",
+    "kind": "references",
+    "title": "0002. Feature layered architecture (Presentation / Domain / Data)",
+    "scope": "nootinder-mobile",
+    "lifecycle": "project-snapshot"
+  },
+  "mobile/references/projects/nootinder-mobile/docs/adr/0003-offline-first.md": {
+    "path": "mobile/references/projects/nootinder-mobile/docs/adr/0003-offline-first.md",
+    "kind": "references",
+    "title": "0003. Offline-First data strategy",
+    "scope": "nootinder-mobile",
+    "lifecycle": "project-snapshot"
+  },
+  "mobile/references/projects/nootinder-mobile/docs/adr/0004-multi-tenant-theming.md": {
+    "path": "mobile/references/projects/nootinder-mobile/docs/adr/0004-multi-tenant-theming.md",
+    "kind": "references",
+    "title": "0004. Multi-tenant theming and feature flags",
+    "scope": "nootinder-mobile",
+    "lifecycle": "project-snapshot"
+  },
+  "mobile/references/projects/nootinder-mobile/docs/adr/0006-localization-strings.md": {
+    "path": "mobile/references/projects/nootinder-mobile/docs/adr/0006-localization-strings.md",
+    "kind": "references",
+    "title": "0006. Локализация: строковые ресурсы, UiText и StringProvider",
+    "scope": "nootinder-mobile",
+    "lifecycle": "project-snapshot"
+  },
+  "mobile/references/projects/nootinder-mobile/docs/architecture.md": {
+    "path": "mobile/references/projects/nootinder-mobile/docs/architecture.md",
+    "kind": "references",
+    "title": "Architecture",
+    "scope": "nootinder-mobile",
+    "lifecycle": "project-snapshot"
+  },
+  "mobile/references/projects/nootinder-mobile/docs/commands.md": {
+    "path": "mobile/references/projects/nootinder-mobile/docs/commands.md",
+    "kind": "references",
+    "title": "Commands",
+    "scope": "nootinder-mobile",
+    "lifecycle": "project-snapshot"
+  },
+  "mobile/references/projects/nootinder-mobile/docs/data-flow-offline-first.md": {
+    "path": "mobile/references/projects/nootinder-mobile/docs/data-flow-offline-first.md",
+    "kind": "references",
+    "title": "Offline-First: сеть → Room → UI",
+    "scope": "nootinder-mobile",
+    "lifecycle": "project-snapshot"
+  }
+}

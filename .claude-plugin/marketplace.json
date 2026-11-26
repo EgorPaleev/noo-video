@@ -1,0 +1,14 @@
+{
+  "name": "noorules-video",
+  "owner": {
+    "name": "NooRules"
+  },
+  "description": "Сценарии, генерация медиа, Higgsfield и Remotion.",
+  "plugins": [
+    {
+      "name": "noorules-video",
+      "source": "./plugins/noorules-video",
+      "description": "Сценарии, генерация медиа, Higgsfield и Remotion."
+    }
+  ]
+}
